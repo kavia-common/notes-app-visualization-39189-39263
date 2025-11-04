@@ -1,41 +1,53 @@
 # Remotion video
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.gif">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
-
-Welcome to your Remotion project!
+Welcome to the Ocean Notes video project powered by Remotion.
 
 ## Commands
 
-**Install Dependencies**
-
-```console
+Install dependencies:
+```bash
 npm i
 ```
 
-**Start Preview**
-
-```console
+Start the Remotion Studio (preview on port 3000):
+```bash
 npm run dev
 ```
 
-**Render video**
-
-```console
-npx remotion render
+Render the main Notes Showcase video (1080p, ~37s, 30fps):
+```bash
+# Render to MP4 (H.264) using the default entry (src/index.ts) and composition id
+npx remotion render src/index.ts NotesShowcase out/ocean-notes.mp4
 ```
 
-**Upgrade Remotion**
+Bundle the project (optional):
+```bash
+npm run build
+```
 
-```console
+Upgrade Remotion:
+```bash
 npx remotion upgrade
 ```
+
+## Composition details
+
+- Composition ID: `NotesShowcase`
+- Resolution: 1920x1080
+- FPS: 30
+- Duration: 1110 frames (~37 seconds)
+- Theme: Ocean Professional
+- Sequence order:
+  1. Intro (logo/title)
+  2. App bar reveal
+  3. Notes grid showcase
+  4. Add note (modal)
+  5. Edit note highlight
+  6. Search and filter accent
+  7. Delete and undo
+  8. Outro with CTA
+
+No external APIs or special environment variables are required. The preview should run on port 3000 by default.
 
 ## Docs
 
